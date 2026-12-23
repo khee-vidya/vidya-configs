@@ -1,6 +1,6 @@
 {
   "applicationId": "bhuvana.khee.in",
-  "forceUpdate": true,
+  "forceUpdate": false,
   "versionCode": 46,
   "updateUrl": "https://play.google.com/store/apps/details?id=bhuvana.khee.in",
   "versionName": "New Version 2.0.46",
